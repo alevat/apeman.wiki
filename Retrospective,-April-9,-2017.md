@@ -1,0 +1,1 @@
+This first retrospective is happening on a Sunday about four weeks into the project.
