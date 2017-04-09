@@ -1,1 +1,1 @@
-Welcome to the apeman wiki!
+Use the links in the sidebar to access content.
