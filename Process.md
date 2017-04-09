@@ -30,4 +30,4 @@ Before an issue may be assigned to the **Done** state:
 
 **WIP**: There may only be a maximum of one issue **In Progress** per active participant at any one given time. Though it should be an exceptional case, it is permitted to move an issue back into **On Deck** if it's expedient to put an issue on hold.
 
-**Cadence**: The workflow is continuous as opposed to following defined iterations. To support continuous improvement, each week will conclude with an informal Retrospective with observations recorded in the APEMAN wiki.
+**Cadence**: The workflow is continuous as opposed to following defined iterations. To support continuous improvement, each week will conclude with an informal [Retrospective](Retrospectives) with observations recorded in the APEMAN wiki.
