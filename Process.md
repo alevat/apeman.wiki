@@ -21,10 +21,10 @@ Before an issue may be promoted to the **On Deck** state:
 Before an issue may be assigned to the **Done** state:
 * All Acceptance Criteria must be met
 * For implementation tasks:
-** Sufficient unit and integration tests must be defined
-** The code must pass the continuous integration build (implying all test and quality measures have passed)
-** Any necessary BDD tests must be implemented and passing
-** The issue's code branch must be merged to master and the issue closed
+* Sufficient unit and integration tests must be defined
+    * The code must pass the continuous integration build (implying all test and quality measures have passed)
+    * Any necessary BDD tests must be implemented and passing
+    * The issue's code branch must be merged to master and the issue closed
 
 # Workflow
 
