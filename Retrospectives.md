@@ -1,1 +1,3 @@
+This page provides links to the weekly retrospectives for the project.
+
 * [April 9, 2017](Retrospective,-April-9,-2017)
