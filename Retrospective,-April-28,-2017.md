@@ -1,0 +1,1 @@
+Missed writing last week's retrospective. Mostly have been working on other things (getting hired, software study, etc.) the past two weeks. Did get through a few issues though. To help re-energize, I'm refocusing the v0.1 release on basic functionality that'll help me track my own progress.
